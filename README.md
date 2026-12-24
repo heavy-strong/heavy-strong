@@ -22,6 +22,7 @@
 | 프로젝트 | 상태 | 설명 | 기술 |
 | --- | --- | --- | --- |
 | **업무 프로젝트** | 🟢 운영 중 | ERP · API 서버 · 웹사이트 개발 및 운영 (비공개) | |
+| **[startxend-note](https://github.com/heavy-strong/startxend-note)** | 🟡 개발 중 | macOS 데스크톱과 브라우저에서 쓰는 한국어 개인 노트 앱 | Electron, Vite, SwiftUI |
 
 <br>
 
@@ -46,7 +47,7 @@
 
 <br>
 
-#### 🤝 오픈소스에 고쳐 넣은 것
+#### 🤝 오픈소스를 포크해서 고쳐 쓴 것
 
 - [Image-Captioning-in-ComfyUI](https://github.com/heavy-strong/Image-Captioning-in-ComfyUI): 다양한 확장자의 이미지를 캡셔닝할 수 있도록 수정
 - [get-windows](https://github.com/heavy-strong/get-windows): 한글 이름 브라우저도 인식하도록 호환성 수정
@@ -63,19 +64,18 @@
 
 | 프로젝트 | 설명 | 기술 |
 | --- | --- | --- |
-| [school-meal-api](https://github.com/heavy-strong/school-meal-api) | 전국 학교 급식 메뉴 API | PHP |
+| [school-meal-api](https://github.com/heavy-strong/school-meal-api) | 전국 학교 급식 메뉴 API (운영 종료) | PHP |
 | [school-search-api](https://github.com/heavy-strong/school-search-api) | 전국 학교 검색 API | PHP |
-| [naver-keyword-api](https://github.com/heavy-strong/naver-keyword-api) | 네이버 실시간 검색어 TOP 20 API | PHP |
-| [news-bird](https://github.com/heavy-strong/news-bird) | 2017 DGSW 소프트웨어 축제 팀 프로젝트, 뉴스 서비스 | PHP |
-| [dgsw-ai](https://github.com/heavy-strong/dgsw-ai) | 라즈베리파이 기반 DGSW 학생 맞춤 AI 비서 | Node.js |
+| [naver-keyword-api](https://github.com/heavy-strong/naver-keyword-api) | 네이버 실시간 검색어 TOP 20 API (운영 종료) | PHP |
+| [news-bird](https://github.com/heavy-strong/news-bird) | 2017 DGSW 소프트웨어 축제 팀 프로젝트, 뉴스 서비스 (운영 종료) | PHP |
+| [dgsw-ai](https://github.com/heavy-strong/dgsw-ai) | 라즈베리파이 기반 DGSW 학생 맞춤 AI 비서를 목표로 한 실험 (미완성) | Node.js |
 | [JMusic](https://github.com/heavy-strong/JMusic) | 장바구니·검색 기능이 있는 음원 구매 사이트 | React |
-| [SmartReceipt](https://github.com/heavy-strong/SmartReceipt) | 영수증 파일을 관리하는 웹 서비스 | React |
-| [JReader](https://github.com/heavy-strong/JReader) | txt·pdf·epub을 지원하는 전자책 리더 앱 | Android |
+| [SmartReceipt](https://github.com/heavy-strong/SmartReceipt) | 영수증 파일을 관리하는 웹 서비스의 화면 시안 (미완성) | React |
+| [JReader](https://github.com/heavy-strong/JReader) | 폴더를 둘러보며 txt 파일을 읽는 리더 앱 | Android |
 | [drawing-with-friends](https://github.com/heavy-strong/drawing-with-friends) | 그림을 그리고 갤러리에 공유하는 앱 | Java, JavaFX |
 | [deliveryWeb](https://github.com/heavy-strong/deliveryWeb) | 가맹·일반·관리자 회원을 갖춘 배달 웹 서비스 | PHP |
 | [booth-manager](https://github.com/heavy-strong/booth-manager) | 행사장 부스 관리 웹 서비스 | PHP, jQuery |
 | [movieEditor](https://github.com/heavy-strong/movieEditor) | 웹 영상 편집기 | PHP, JavaScript |
-| [blocre](https://github.com/heavy-strong/blocre) | 블록을 조합해 블로그를 만드는 웹 서비스 | PHP, JavaScript |
 
 </details>
 
